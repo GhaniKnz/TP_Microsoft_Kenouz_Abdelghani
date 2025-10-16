@@ -1,0 +1,11 @@
+C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\eval\TP1\Frisbee\Frisbee.Core\bin\Debug\net8.0\Frisbee.Core.deps.json
+C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\eval\TP1\Frisbee\Frisbee.Core\bin\Debug\net8.0\Frisbee.Core.dll
+C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\eval\TP1\Frisbee\Frisbee.Core\bin\Debug\net8.0\Frisbee.Core.pdb
+C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\eval\TP1\Frisbee\Frisbee.Core\obj\Debug\net8.0\Frisbee.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\eval\TP1\Frisbee\Frisbee.Core\obj\Debug\net8.0\Frisbee.Core.AssemblyInfoInputs.cache
+C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\eval\TP1\Frisbee\Frisbee.Core\obj\Debug\net8.0\Frisbee.Core.AssemblyInfo.cs
+C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\eval\TP1\Frisbee\Frisbee.Core\obj\Debug\net8.0\Frisbee.Core.csproj.CoreCompileInputs.cache
+C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\eval\TP1\Frisbee\Frisbee.Core\obj\Debug\net8.0\Frisbee.Core.dll
+C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\eval\TP1\Frisbee\Frisbee.Core\obj\Debug\net8.0\refint\Frisbee.Core.dll
+C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\eval\TP1\Frisbee\Frisbee.Core\obj\Debug\net8.0\Frisbee.Core.pdb
+C:\Users\abdelghani.kenouz\Desktop\Master__Cybersec\eval\TP1\Frisbee\Frisbee.Core\obj\Debug\net8.0\ref\Frisbee.Core.dll
